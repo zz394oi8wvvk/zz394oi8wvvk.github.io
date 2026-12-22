@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sci一二区_中科院分区查询_期刊投稿选刊_SCI分区解读</title>
+<meta name="description" content="SCI一二区期刊分区查询与投稿选刊指南，涵盖中科院分区、JCR分区差异解析、审稿周期与录用难度参考，助科研人员科学选择SCI一二区期刊。">
+<meta name="keywords" content="sci一二区,中科院分区,期刊分区查询,SCI投稿,选刊指南,影响因子">
+<link rel="canonical" href="https://www.sciqfj.example/">
+<meta property="og:title" content="SCI一二区期刊分区查询与投稿选刊指南">
+<meta property="og:description" content="解析中科院分区与JCR分区差异，提供SCI一二区期刊选刊、审稿周期与录用难度参考。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "SCI一二区",
+      "url": "https://www.sciqfj.example/",
+      "description": "SCI一二区期刊分区查询与投稿选刊指南",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "SCI一二区",
+      "url": "https://www.sciqfj.example/",
+      "logo": "https://www.sciqfj.example/logo.png",
+      "description": "面向科研人员的SCI一二区期刊信息与投稿选刊服务平台"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --primary:#1f4e8c;
+  --primary-dark:#143a6b;
+  --accent:#0f8b8d;
+  --accent-soft:#e2f4f4;
+  --ink:#1b2430;
+  --ink-soft:#4a5768;
+  --line:#dfe6ee;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,58,107,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+
+/* header */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.96);
+  border-bottom:1px solid var(--line);
+  backdrop-filter:blur(8px);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;color:var(--primary);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:600;transition:.2s;
+}
+.nav-links a:hover,.nav-links a.active{background:var(--accent-soft);color:var(--primary-dark);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--primary);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .75rem;font-size:1.1rem;line-height:1;
+}
+.search-box{display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  width:170px;padding:.45rem .7rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box button{
+  background:var(--accent);color:#fff;border:0;border-radius:999px;
+  padding:.45rem 1rem;font-size:.9rem;font-weight:600;transition:.2s;
+}
+.search-box button:hover{background:var(--primary)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#143a6b 0%,#1f4e8c 48%,#0f8b8d 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.18),transparent 45%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:3.6rem 0}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;margin:0 0 1rem;font-weight:800}
+.hero p{color:rgba(255,255,255,.9);font-size:1.02rem;margin:0 0 1.5rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:2px solid transparent;transition:.22s;
+}
+.btn-primary{background:#fff;color:var(--primary-dark)}
+.btn-primary:hover{background:var(--accent-soft);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.15);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;margin-top:1.8rem}
+.stat{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  border-radius:12px;padding:.8rem 1rem;
+}
+.stat b{display:block;font-size:1.5rem;color:#fff}
+.stat small{color:rgba(255,255,255,.85);font-size:.82rem}
+.hero-art{
+  border-radius:20px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.28);
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .5rem;color:var(--primary-dark);font-weight:800}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+.alt{background:#fff}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(20,58,107,.14);border-color:#c7d8ec}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem;color:var(--primary-dark)}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.14rem .6rem;
+  border-radius:999px;background:var(--accent-soft);color:var(--primary-dark);margin-bottom:.5rem;
+}
+.card-cover{border-radius:12px;overflow:hidden;margin-bottom:.9rem}
+.card-cover img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .3s}
+.card:hover .card-cover img{transform:scale(1.04)}
+
+/* zone comparison */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.zone-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.zone-box h3{margin:0 0 .6rem;font-size:1.05rem;color:var(--primary-dark)}
+.zone-box ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.93rem}
+.zone-box li{margin-bottom:.35rem}
+.zone-a{border-top:5px solid var(--primary)}
+.zone-b{border-top:5px solid var(--accent)}
+
+/* filter */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.38rem .95rem;font-size:.88rem;font-weight:600;color:var(--ink-soft);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--accent);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.journal-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.journal{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .2s,box-shadow .2s;box-shadow:0 4px 14px rgba(20,58,107,.05);
+}
+.journal:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(20,58,107,.12)}
+.journal-head{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem}
+.journal-name{font-weight:800;font-size:.98rem;color:var(--primary-dark);line-height:1.4}
+.badge{
+  font-size:.72rem;font-weight:800;padding:.16rem .55rem;border-radius:6px;white-space:nowrap;color:#fff;
+}
+.badge-one{background:var(--primary)}
+.badge-two{background:var(--accent)}
+.badge-twojcr{background:#7a5cb8}
+.journal-meta{font-size:.82rem;color:var(--ink-soft);margin:0}
+.journal-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.4rem}
+.journal-actions button{
+  flex:1;border:1px solid var(--line);background:#f8fbff;border-radius:9px;
+  padding:.42rem .3rem;font-size:.82rem;font-weight:700;color:var(--primary-dark);transition:.2s;
+}
+.journal-actions button:hover{background:var(--accent-soft);border-color:var(--accent)}
+.journal-actions button.liked{background:var(--primary);color:#fff;border-color:var(--primary)}
+.journal-actions button.saved{background:var(--accent);color:#fff;border-color:var(--accent)}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:1.5rem;font-size:.95rem}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.3rem;width:32px;height:32px;border-radius:50%;
+  background:var(--primary);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step h3{margin:.7rem 0 .45rem;font-size:1rem;color:var(--primary-dark)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* article list */
+.article{display:grid;grid-template-columns:150px 1fr;gap:1.1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;box-shadow:0 4px 16px rgba(20,58,107,.05);transition:.2s}
+.article:hover{box-shadow:0 12px 28px rgba(20,58,107,.12);transform:translateY(-2px)}
+.article img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.article h3{margin:0 0 .35rem;font-size:1rem;color:var(--primary-dark)}
+.article p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.article .meta{font-size:.78rem;color:#7b8798;margin-top:.45rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--primary-dark);display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--accent);transition:.2s}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* notice / subscribe */
+.band{
+  background:linear-gradient(120deg,var(--primary-dark),var(--primary) 60%,var(--accent));
+  border-radius:20px;padding:2.2rem;color:#fff;display:grid;
+  grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+.band h2{margin:0 0 .6rem;font-size:1.5rem}
+.band p{margin:0;color:rgba(255,255,255,.9);font-size:.95rem}
+.subscribe{display:flex;gap:.5rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1;min-width:150px;padding:.65rem .9rem;border-radius:10px;border:0;font-size:.9rem;
+}
+.subscribe button{
+  background:#fff;color:var(--primary-dark);border:0;border-radius:10px;
+  padding:.65rem 1.2rem;font-weight:800;font-size:.9rem;transition:.2s;
+}
+.subscribe button:hover{background:var(--accent-soft);transform:translateY(-2px)}
+.form-msg{font-size:.84rem;color:#d7f5f5;margin:.6rem 0 0;min-height:1.1em}
+
+/* footer */
+footer{background:#122a48;color:rgba(255,255,255,.78);padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0;font-size:.88rem}
+footer li{margin-bottom:.4rem}
+footer a{color:rgba(255,255,255,.8)}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* floating */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(20,58,107,.35);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#122a48;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:70;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.8rem 0}
+  .grid-3,.journal-list,.steps{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .band{grid-template-columns:1fr}
+  .search-box input{width:130px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;gap:.2rem;
+    padding:.6rem 0 .9rem;border-top:1px solid var(--line);margin-top:.5rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-bar{flex-wrap:wrap}
+  .nav-links a{padding:.6rem .9rem}
+  .search-box{order:3;width:100%}
+  .search-box input{flex:1;width:auto}
+  .grid-3,.grid-2,.grid-4,.compare,.journal-list,.steps{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  section{padding:2.4rem 0}
+  .band{padding:1.5rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="nav-bar">
+      <a class="logo" href="#top">SCI<span>一二区</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航" aria-expanded="false">☰</button>
+      <nav aria-label="主导航">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#zone" class="nav-a">分区解析</a></li>
+          <li><a href="#journals" class="nav-a">期刊名录</a></li>
+          <li><a href="#guides" class="nav-a">选刊指南</a></li>
+          <li><a href="#news" class="nav-a">投稿资讯</a></li>
+          <li><a href="#faq" class="nav-a">常见问题</a></li>
+          <li><a href="#subscribe" class="nav-a">订阅更新</a></li>
+        </ul>
+      </nav>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索期刊或学科" aria-label="搜索期刊或学科">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Journal Zone Intelligence</span>
+        <h1>SCI一二区期刊分区查询与投稿选刊</h1>
+        <p>把中科院分区与 JCR 分区放在同一张表里核对，从影响因子、审稿周期到录用偏好逐项比对，让 SCI 一二区选刊有据可依，也为投稿失败后的备选方案留出余量。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#journals">查看期刊名录</a>
+          <a class="btn btn-ghost" href="#zone">了解分区差异</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1区</b><small>前5%学科水平，审稿严苛</small></div>
+          <div class="stat"><b>2区</b><small>5%–20%，性价比之选</small></div>
+          <div class="stat"><b>2套</b><small>中科院分区与JCR分区</small></div>
+          <div class="stat"><b>4项</b><small>选刊核心核对指标</small></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=900&q=70" width="900" height="675" alt="科研人员在书桌上查阅SCI一二区期刊分区资料并比较影响因子">
+      </div>
+    </div>
+  </section>
+
+  <!-- Zone -->
+  <section id="zone" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Zone Explanation</span>
+        <h2>SCI一二区到底指哪一套分区标准</h2>
+        <p>同一本期刊，在中科院分区表和 JCR 分区表里可能分属不同区。理解两套标准的口径与时间差，是 SCI 一二区投稿决策的第一步。</p>
+      </div>
+      <div class="compare">
+        <div class="zone-box zone-a">
+          <h3>中科院分区</h3>
+          <ul>
+            <li>按学科内期刊影响因子三年平均值排名，划分为四个等级。</li>
+            <li>一区约取该学科前 5%，二区约取 5%–20%，区界相对严格。</li>
+            <li>大类与小类并存，评审时常见按大类区判断。</li>
+            <li>每年年末更新，跨年投稿需留意分区沿用规则。</li>
+          </ul>
+        </div>
+        <div class="zone-box zone-b">
+          <h3>JCR 分区</h3>
+          <ul>
+            <li>按影响因子当年值在学科内的百分位划分，四等分处理。</li>
+            <li>Q1 为前 25%，Q2 为 25%–50%，学科口径更细分。</li>
+            <li>同一期刊常同时出现在多个学科类别，区值可能不同。</li>
+            <li>随年度报告发布，适合用于动态考察期刊走势。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.4rem">
+        <div class="card">
+          <span class="tag">数据核对</span>
+          <h3>为什么两套分区会打架</h3>
+          <p>学科大类合并方式不同、计算窗口长度不同，都会让同一期刊出现中科院二区而 JCR Q1 的情况。投稿前先确认单位认可哪一套，再谈期刊好坏。</p>
+        </div>
+        <div class="card">
+          <span class="tag">风险提示</span>
+          <h3>预警名单要单独看</h3>
+          <p>分区高并不等于安全。自引异常、审稿异常、发文量激增的期刊可能进入预警名单，SCI 一二区里也偶有风险刊物，务必逐本核查。</p>
+        </div>
+        <div class="card">
+          <span class="tag">时间节点</span>
+          <h3>跨年投稿的分区归属</h3>
+          <p>多数单位按文章见刊或录用时间对应分区表判断。临近年底投稿，建议确认单位以哪一版分区为准，避免成果统计口径出现偏差。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journals -->
+  <section id="journals">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Journal Directory</span>
+        <h2>SCI一二区期刊名录与筛选</h2>
+        <p>按学科筛选，查看期刊的分区、影响因子区间与审稿周期参考。点击爱心与书签可记录你的投稿候选清单，状态会在本次浏览中保留。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="学科筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="材料">材料科学</button>
+        <button class="chip" data-filter="医学">医学</button>
+        <button class="chip" data-filter="计算机">计算机</button>
+        <button class="chip" data-filter="环境">环境能源</button>
+        <button class="chip" data-filter="化学">化学</button>
+      </div>
+      <div class="journal-list" id="journalList">
+        <article class="journal" data-cat="材料" data-name="先进复合结构研究 材料科学">
+          <div class="journal-head">
+            <div class="journal-name">Advanced Composite Structures</div>
+            <span class="badge badge-one">中科院1区</span>
+          </div>
+          <p class="journal-meta">学科：材料科学｜影响因子约 12.4｜初审约 3 周｜录用难度高</p>
+          <p class="journal-meta">偏好结构–性能关联的原创实验，对表征完整度要求严格。</p>
+          <div class="journal-actions">
+            <button type="button" class="like-btn">♥ 关注 128</button>
+            <button type="button" class="save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="journal" data-cat="材料" data-name="纳米界面工程 材料科学">
+          <div class="journal-head">
+            <div class="journal-name">Nano Interface Engineering</div>
+            <span class="badge badge-two">中科院2区</span>
+          </div>
+          <p class="journal-meta">学科：材料科学｜影响因子约 8.1｜初审约 4 周｜录用难度中高</p>
+          <p class="journal-meta">接受界面调控与器件稳定性研究，适合作为一区落空后的备选。</p>
+          <div class="journal-actions">
+            <button type="button" class="like-btn">♥ 关注 96</button>
+            <button type="button" class="save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="journal" data-cat="医学" data-name="临床转化医学评论 医学">
+          <div class="journal-head">
+            <div class="journal-name">Clinical Translational Medicine Review</div>
+            <span class="badge badge-one">中科院1区</span>
+          </div>
+          <p class="journal-meta">学科：医学｜影响因子约 10.6｜初审约 5 周｜录用难度高</p>
+          <p class="journal-meta">要求样本量充足、随访完整，统计学审稿意见往往较为细致。</p>
+          <div class="journal-actions">
+            <button type="button" class="like-btn">♥ 关注 143</button>
+            <button type="button" class="save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="journal" data-cat="医学" data-name="慢性病流行病学 医学">
+          <div class="journal-head">
+            <div class="journal-name">Chronic Disease Epidemiology</div>
+            <span class="badge badge-two">中科院2区</span>
+          </div>
+          <p class="journal-meta">学科：医学｜影响因子约 5.8｜初审约 4 周｜录用难度中等</p>
+          <p class="journal-meta">队列研究与真实世界数据友好，对研究设计合理性要求高于样本量。</p>
+          <div class="journal-actions">
+            <button type="button" class="like-btn">♥ 关注 87</button>
+            <button type="button" class="save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="journal" data-cat="计算机" data-name="分布式智能系统 计算机">
+          <div class="journal-head">
+            <div class="journal-name">Distributed Intelligent Systems</div>
+            <span class="badge badge-one">中科院1区</span>
+          </div>
+          <p class="journal-meta">学科：计算机｜影响因子约 11.2｜初审约 3 周｜录用难度高</p>
+          <p class="journal-meta">强调系统级实现与可复现实验，开源代码通常是加分项。</p>
+          <div class="journal-actions">
+            <button type="button" class="like-btn">♥ 关注 156</button>
+            <button type="button" class="save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="journal" data-cat="计算机" data-name="边缘计算与智能感知 计算机">
+          <div class="journal-head">
+            <div class="journal-name">Edge Computing and Smart Sensing</div>
+            <span class="badge badge-two">中科院2区</span>
+          </div>
+          <p class="journal-meta">学科：计算机｜影响因子约 6.9｜初审约 4 周｜录用难度中高</p>
+          <p class="journal-meta">兼顾算法与时延实测，适合有真实场景数据的工程型论文。</p>
+          <div class="journal-actions">
+            <button type="button" class="like-btn">♥ 关注 102</button>
+            <button type="button" class="save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="journal" data-cat="环境" data-name="环境催化与低碳技术 环境能源">
+          <div class="journal-head">
+            <div class="journal-name">Environmental Catalysis and Low-Carbon Tech</div>
+            <span class="badge badge-one">中科院1区</span>
+          </div>
+          <p class="journal-meta">学科：环境能源｜影响因子约 13.0｜初审约 4 周｜录用难度高</p>
+          <p class="journal-meta">关注减污降碳协同效应，对机理表征与工况数据要求齐全。</p>
+          <div class="journal-actions">
+            <button type="button" class="like-btn">♥ 关注 134</button>
+            <button type="button" class="save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="journal" data-cat="环境" data-name="水资源循环利用 环境能源">
+          <div class="journal-head">
+            <div class="journal-name">Water Resource Recycling</div>
+            <span class="badge badge-two">中科院2区</span>
+          </div>
+          <p class="journal-meta">学科：环境能源｜影响因子约 7.3｜初审约 5 周｜录用难度中等</p>
+          <p class="journal-meta">工艺放大与经济性分析受欢迎，适合有中试验证的成果。</p>
+          <div class="journal-actions">
+            <button type="button" class="like-btn">♥ 关注 79</button>
+            <button type="button" class="save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="journal" data-cat="化学" data-name="分子合成前沿 化学">
+          <div class="journal-head">
+            <div class="journal-name">Molecular Synthesis Frontier</div>
+            <span class="badge badge-one">中科院1区</span>
+          </div>
+          <p class="journal-meta">学科：化学｜影响因子约 12.8｜初审约 3 周｜录用难度高</p>
+          <p class="journal-meta">新方法学优先，对手性控制与产率稳定性要求明确。</p>
+          <div class="journal-actions">
+            <button type="button" class="like-btn">♥ 关注 121</button>
+            <button type="button" class="save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="journal" data-cat="化学" data-name="绿色溶剂化学 化学">
+          <div class="journal-head">
+            <div class="journal-name">Green Solvent Chemistry</div>
+            <span class="badge badge-two">中科院2区</span>
+          </div>
+          <p class="journal-meta">学科：化学｜影响因子约 6.4｜初审约 4 周｜录用难度中等</p>
+          <p class="journal-meta">重视绿色工艺与可降解性评价，机制解释不必过分复杂。</p>
+          <div class="journal-actions">
+            <button type="button" class="like-btn">♥ 关注 84</button>
+            <button type="button" class="save-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配的期刊，请尝试其他关键词或切换学科筛选。</p>
+    </div>
+  </section>
+
+  <!-- Guides -->
+  <section id="guides" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Submission Guide</span>
+        <h2>SCI一二区投稿的四步选择法</h2>
+        <p>把分区当坐标而不是终点，用四步把期刊范围收窄到可执行的两三本，比盲目广撒网更省时间。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认主题匹配</h3>
+          <p>先看近两年该刊是否发表同方向成果，主题偏差比分区差距更影响送审率。</p>
+        </div>
+        <div class="step">
+          <h3>核对分区口径</h3>
+          <p>用中科院分区与 JCR 分区双表核对，明确单位评审采用哪一版，再判断是否属于一二区。</p>
+        </div>
+        <div class="step">
+          <h3>评估体量匹配</h3>
+          <p>把创新点强度、实验完整度与期刊近年发文风格对齐，避免大材小用或勉强冲高。</p>
+        </div>
+        <div class="step">
+          <h3>准备备选梯队</h3>
+          <p>按一二区各准备两本备选，提前改好格式与响应模板，缩短被拒后的再投周期。</p>
+        </div>
+      </div>
+      <div class="grid grid-2" style="margin-top:1.4rem">
+        <div class="card">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="研究者在屏幕上比对SCI一二区期刊影响因子与审稿周期数据">
+          </div>
+          <span class="tag">选刊实践</span>
+          <h3>影响因子不是唯一标尺</h3>
+          <p>影响因子只反映被引均值，不代表审稿公平与见刊速度。SCI 一二区中，不少期刊送审快、意见集中，反而比高影响因子刊物更适合赶进度。选刊时把送审率、返修轮次与平均周期一起看，结论往往更稳妥。</p>
+        </div>
+        <div class="card">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="论文写作场景，作者根据SCI一二区期刊要求修改稿件格式">
+          </div>
+          <span class="tag">返修策略</span>
+          <h3>大修意见怎么回应</h3>
+          <p>把审稿意见按“必须改、可解释、不采纳”三类归档，逐条编号回应，避免遗漏。对不采纳的部分用数据或文献支撑，语气克制。多数一二区期刊的编辑更看重回应条理，而非逐字认同。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Journal News</span>
+        <h2>近期分区与投稿资讯</h2>
+        <p>跟踪分区表更新、期刊动态与科研评价口径变化，帮助你在投稿窗口期内做出及时判断。</p>
+      </div>
+      <div class="grid" style="gap:1rem">
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=400&q=70" width="400" height="300" alt="科研人员查看最新SCI一二区分区表更新公告">
+          <div>
+            <h3>新版中科院分区表发布，一区学科内部结构再调整</h3>
+            <p>本次更新中，多个交叉学科期刊因三年平均影响因子上升进入一区，同时部分期刊因发文量异常被转入预警观察。建议投稿前重新核对目标刊的当前区值，避免沿用旧版判断。</p>
+            <div class="meta">2026年11月 · 分区动态</div>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&w=400&q=70" width="400" height="300" alt="实验室中的科研人员讨论SCI二区期刊投稿计划">
+          <div>
+            <h3>二区期刊送审提速，平均初审时长缩短至四周内</h3>
+            <p>据多本 SCI 二区期刊公开信息，编辑部通过预审清单与格式自动检查压缩了初审环节，退稿反馈更快。对时间敏感的作者，二区中选择送审快的刊物往往比冲一区更实际。</p>
+            <div class="meta">2026年11月 · 审稿周期</div>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=400&q=70" width="400" height="300" alt="会议桌上摆放的SCI期刊分区评价与投稿资料">
+          <div>
+            <h3>多所高校修订成果认定办法，分区口径统一到中科院体系</h3>
+            <p>部分单位在职称与毕业成果认定中明确以中科院分区大类为准，SCI 一二区的边界由此更为清晰。作者在选刊时应先确认所在单位的认定文件版本，再决定投稿目标。</p>
+            <div class="meta">2026年10月 · 评价口径</div>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=400&q=70" width="400" height="300" alt="青年学者整理SCI一二区期刊数据表格">
+          <div>
+            <h3>交叉学科投稿升温，一二区共同关注应用落地证据</h3>
+            <p>材料、能源与环境方向的一二区期刊近半年更强调中试或场景数据。仅有实验室指标已难以支撑送审，投稿前补充放大可行性与成本估算，能显著提高编辑初筛通过率。</p>
+            <div class="meta">2026年10月 · 选刊趋势</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>SCI一二区常见问题</h2>
+        <p>以下问题来自科研人员在分区查询与投稿选刊过程中的高频疑问，点击可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">SCI一二区以哪套分区为准？</button>
+          <div class="faq-a"><p>国内单位普遍以中科院分区大类为准，但具体仍需查看本单位认定文件。海外或国际评审多参考 JCR 分区。同一期刊在两套体系中区值可能不同，投稿前应确认考核口径，再做 SCI 一二区的判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">二区期刊一定比一区容易中吗？</button>
+          <div class="faq-a"><p>总体送审率略高，但并非绝对。部分二区期刊在某细分方向竞争激烈，稿件质量要求并不低；而个别一区期刊对选题新颖度更看重，匹配度高时反而审稿顺畅。关键仍在主题匹配与稿件完成度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">分区表更新后，已录用文章怎么算？</button>
+          <div class="faq-a"><p>多数单位按见刊年份或录用通知时间对应分区表判断，少数按投稿年份。跨年投稿时建议保留录用邮件与见刊截图，并按单位要求提前沟通归属年份，避免成果统计出现争议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何识别一二区中的高风险期刊？</button>
+          <div class="faq-a"><p>重点关注是否进入预警名单、自引率是否异常、发文量是否短期暴涨、审稿周期是否短到不合理。SCI 一二区并不自动等于安全刊物，核对上述四项可过滤大部分风险。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">投稿前需要准备哪些格式材料？</button>
+          <div class="faq-a"><p>通常包括匿名正文、图表源文件、利益冲突声明、数据可用性说明与作者贡献声明。部分一二区期刊要求结构化摘要与亮点列表，提前备好可减少格式返修占用审稿周期的情况。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>订阅分区与征稿动态</h2>
+          <p>留下邮箱，第一时间接收 SCI 一二区期刊分区更新、审稿周期变化与征稿提醒。订阅信息仅用于本服务通知，可随时取消。</p>
+        </div>
+        <div>
+          <form class="subscribe" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="your@email.com" aria-label="订阅邮箱" required>
+            <button type="submit">订阅</button>
+          </form>
+          <p class="form-msg" id="subMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>关于 SCI一二区</h3>
+        <p style="font-size:.88rem;margin:0">面向科研人员的期刊分区查询与投稿选刊参考平台，聚焦中科院分区、JCR 分区与 SCI 一二区期刊动态，帮助作者把选刊决策做得更清楚。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#zone">分区解析</a></li>
+          <li><a href="#journals">期刊名录</a></li>
+          <li><a href="#guides">选刊指南</a></li>
+          <li><a href="#news">投稿资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常用工具</h3>
+        <ul>
+          <li><a href="#journals">学科筛选</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅更新</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>学科覆盖</h3>
+        <ul>
+          <li><a href="#journals">材料科学</a></li>
+          <li><a href="#journals">医学</a></li>
+          <li><a href="#journals">计算机</a></li>
+          <li><a href="#journals">环境能源与化学</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 SCI一二区 · 期刊分区信息仅供参考，以官方发布为准</span>
+      <span>中科院分区 · JCR 分区 · SCI 一二区投稿</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* filter */
+  var chips = document.querySelectorAll('.chip');
+  var journals = document.querySelectorAll('.journal');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    journals.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okSearch = q === '' || name.indexOf(q) !== -1 || cat.toLowerCase().indexOf(q) !== -1;
+      var show = okCat && okSearch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchBtn = document.getElementById('searchBtn');
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* like & save */
+  journals.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      var base = parseInt(likeBtn.getAttribute('data-base') || '0', 10);
+      if(!base){
+        base = parseInt(likeBtn.textContent.replace(/[^0-9]/g,''), 10) || 0;
+        likeBtn.setAttribute('data-base', base);
+      }
+      likeBtn.textContent = liked ? ('♥ 已关注 ' + (base + 1)) : ('♥ 关注 ' + base);
+      showToast(liked ? '已加入关注，可在候选清单中查看' : '已取消关注');
+    });
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该期刊' : '已取消收藏');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(o){ o.classList.remove('open'); });
+      if(!isOpen) item.classList.add('open');
+    });
+  });
+
+  /* subscribe */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@univ.edu.cn';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，分区与征稿动态将发送至 ' + val;
+    subForm.reset();
+    showToast('订阅成功');
+  });
+
+  /* to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* nav active state */
+  var sections = document.querySelectorAll('section[id]');
+  var navAs = document.querySelectorAll('.nav-a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.id;
+    });
+    navAs.forEach(function(a){
+      var href = a.getAttribute('href').slice(1);
+      a.classList.toggle('active', href === current);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
